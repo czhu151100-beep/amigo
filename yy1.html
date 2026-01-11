@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>顺路找宠 | 专业众包寻宠平台 - 北京</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #050505;
+            color: #ffffff;
+            margin: 0;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #F9E076 50%, #AA8928 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .hero-pattern {
+            background-image: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
+        }
+
+        .status-dot {
+            height: 8px;
+            width: 8px;
+            background-color: #D4AF37;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+            box-shadow: 0 0 10px #D4AF37;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+
+        input, select, textarea {
+            background: #0f0f0f !important;
+            border: 1px solid #222 !important;
+            color: white !important;
+        }
+
+        input:focus {
+            border-color: #D4AF37 !important;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部导航 -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-lg border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex flex-col">
+                <span class="text-xl font-extrabold tracking-tighter gold-gradient italic">PET-FINDER</span>
+                <span class="text-[9px] tracking-[0.3em] text-gray-500 uppercase">Professional Recovery</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-xs font-bold tracking-widest uppercase">
+                <a href="#cases" class="hover:text-yellow-500 transition-colors">找回案例</a>
+                <a href="#experts" class="hover:text-yellow-500 transition-colors">专业力量</a>
+                <a href="#legal" class="hover:text-yellow-500 transition-colors">服务保障</a>
+            </div>
+            <a href="#publish" class="bg-gradient-to-r from-yellow-600 to-yellow-400 px-6 py-2 rounded-full text-black text-xs font-black uppercase tracking-wider hover:scale-105 transition-transform">
+                发布任务
+            </a>
+        </div>
+    </nav>
+
+    <!-- 英雄视觉区 -->
+    <section class="relative min-h-screen flex items-center pt-20 hero-pattern">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex items-center px-3 py-1 rounded-full bg-yellow-500/10 border border-yellow-500/20 text-yellow-500 text-[10px] font-bold uppercase tracking-widest">
+                    <span class="status-dot"></span> 北京区域活跃中
+                </div>
+                <h1 class="text-6xl md:text-8xl font-extrabold leading-tight">
+                    带它 <br> <span class="gold-gradient">回家</span>
+                </h1>
+                <p class="text-gray-400 text-lg font-light leading-relaxed max-w-lg">
+                    利用全市 12,000+ 名实名认证骑手力量，为失散的家庭重燃希望。我们承诺：资金监管，专业搜寻，安全送达。
+                </p>
+                <div class="flex gap-4">
+                    <a href="#publish" class="bg-white text-black px-10 py-4 font-black text-sm uppercase tracking-widest hover:bg-yellow-500 transition-colors">立刻启动</a>
+                    <a href="#cases" class="border border-white/20 px-10 py-4 font-black text-sm uppercase tracking-widest hover:bg-white/5 transition-colors">查看记录</a>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=1000&auto=format&fit=crop" alt="Pet Hero" class="rounded-3xl shadow-2xl border border-white/10 grayscale hover:grayscale-0 transition-all duration-700">
+                <div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-2xl">
+                    <div class="text-3xl font-black text-white">4,829</div>
+                    <div class="text-[10px] text-gray-500 uppercase tracking-widest">累计找回宠物</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成功案例图库 -->
+    <section id="cases" class="py-32 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-4xl font-bold mb-4 uppercase italic">寻回记录 <span class="text-yellow-600 font-light">Gallery</span></h2>
+                    <p class="text-gray-500 text-xs tracking-widest uppercase">真实的寻回故事，每天都在发生</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Case 1 -->
+                <div class="group relative overflow-hidden rounded-2xl aspect-[4/5] glass-card">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=800&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute bottom-0 p-8">
+                        <span class="text-[10px] font-bold text-green-500 uppercase tracking-tighter bg-green-500/10 px-2 py-1 mb-4 inline-block">找回成功 · 历时4小时</span>
+                        <h4 class="text-xl font-bold mb-2">布偶猫“团团”</h4>
+                        <p class="text-gray-400 text-xs font-light">在海淀区某地下车库被发现，由美团骑手李师傅救助并送还。</p>
+                    </div>
+                </div>
+
+                <!-- Case 2 -->
+                <div class="group relative overflow-hidden rounded-2xl aspect-[4/5] glass-card">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?q=80&w=800&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute bottom-0 p-8">
+                        <span class="text-[10px] font-bold text-green-500 uppercase tracking-tighter bg-green-500/10 px-2 py-1 mb-4 inline-block">找回成功 · 历时2小时</span>
+                        <h4 class="text-xl font-bold mb-2">柴犬“福仔”</h4>
+                        <p class="text-gray-400 text-xs font-light">由于身处繁华商业区，任务发布后即刻被路过的外卖小哥锁定。</p>
+                    </div>
+                </div>
+
+                <!-- Case 3 -->
+                <div class="group relative overflow-hidden rounded-2xl aspect-[4/5] glass-card">
+                    <img src="https://images.unsplash.com/photo-1544568100-847a948585b9?q=80&w=800&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute bottom-0 p-8">
+                        <span class="text-[10px] font-bold text-green-500 uppercase tracking-tighter bg-green-500/10 px-2 py-1 mb-4 inline-block">找回成功 · 历时12小时</span>
+                        <h4 class="text-xl font-bold mb-2">哈士奇“拆迁队”</h4>
+                        <p class="text-gray-400 text-xs font-light">在远郊绿化带被发现，骑手通过平台坐标精准匹配寻回。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 专业力量展示 -->
+    <section id="experts" class="py-32 bg-black border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-20 uppercase tracking-widest italic gold-gradient">核心搜索力量</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+                <div class="space-y-4">
+                    <div class="text-yellow-600 text-4xl"><i class="fas fa-motorcycle"></i></div>
+                    <div class="text-white font-black text-xl">12k+</div>
+                    <div class="text-gray-500 text-[10px] uppercase font-bold tracking-widest">实名骑手</div>
+                </div>
+                <div class="space-y-4">
+                    <div class="text-yellow-600 text-4xl"><i class="fas fa-shield-alt"></i></div>
+                    <div class="text-white font-black text-xl">100%</div>
+                    <div class="text-gray-500 text-[10px] uppercase font-bold tracking-widest">资金存管</div>
+                </div>
+                <div class="space-y-4">
+                    <div class="text-yellow-600 text-4xl"><i class="fas fa-bolt"></i></div>
+                    <div class="text-white font-black text-xl">5min</div>
+                    <div class="text-gray-500 text-[10px] uppercase font-bold tracking-widest">平均响应</div>
+                </div>
+                <div class="space-y-4">
+                    <div class="text-yellow-600 text-4xl"><i class="fas fa-map-marked-alt"></i></div>
+                    <div class="text-white font-black text-xl">0.1m</div>
+                    <div class="text-gray-500 text-[10px] uppercase font-bold tracking-widest">定位精度</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 发布与声明 -->
+    <section id="publish" class="py-32 bg-zinc-950">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="glass-card p-12 rounded-[3rem] border-yellow-500/20">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl font-bold mb-4">开启搜索系统</h3>
+                    <p class="text-gray-500 text-xs uppercase tracking-[0.4em]">Initialize Recovery Order</p>
+                </div>
+                
+                <form class="space-y-10" onsubmit="event.preventDefault(); alert('搜索指令已下达，北京各区骑手正在响应！');">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="space-y-2">
+                            <label class="text-[10px] text-yellow-600 font-bold uppercase tracking-widest">宠物描述</label>
+                            <input type="text" placeholder="品种/颜色/最后走失地" class="w-full px-6 py-4 rounded-xl text-sm" required>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] text-yellow-600 font-bold uppercase tracking-widest">悬赏金额</label>
+                            <select class="w-full px-6 py-4 rounded-xl text-sm appearance-none">
+                                <option>¥500 (基础搜索)</option>
+                                <option>¥1000 (专业加急)</option>
+                                <option>¥3000 (全城覆盖)</option>
+                                <option>¥5000 (特战介入)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[10px] text-yellow-600 font-bold uppercase tracking-widest">习性与健康说明</label>
+                        <textarea placeholder="描述宠物是否怕生、是否有攻击性、接种情况..." class="w-full px-6 py-4 rounded-xl text-sm" rows="3"></textarea>
+                    </div>
+
+                    <div id="legal" class="p-6 bg-black/40 rounded-xl border border-white/5 space-y-4">
+                        <h5 class="text-xs font-bold text-red-500 uppercase"><i class="fas fa-gavel mr-2"></i> 法律声明与保障</h5>
+                        <ul class="text-[10px] text-gray-500 space-y-2 font-light leading-relaxed">
+                            <li>• 资金安全：赏金先由平台锁定，找回并确认后方可释放。</li>
+                            <li>• 披露义务：必须如实告知宠物是否有攻击性，否则宠主须承担第三方伤害责任。</li>
+                            <li>• 平台抽佣：平台将扣除5%作为技术运营管理费。</li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <button type="submit" class="w-full py-5 bg-gradient-to-r from-yellow-600 to-yellow-400 text-black font-black uppercase tracking-widest rounded-2xl hover:scale-[1.02] transition-transform">
+                            授权并发布寻宠令
+                        </button>
+                        <p class="mt-4 text-[9px] text-gray-600 tracking-widest">点击即代表同意《北京区域众包搜寻协议》</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="py-20 border-t border-white/5 text-center text-gray-600 text-[10px] tracking-[0.5em] uppercase">
+        <div class="mb-8 flex justify-center space-x-8 grayscale">
+            <i class="fab fa-weixin text-xl"></i>
+            <i class="fab fa-weibo text-xl"></i>
+            <i class="fas fa-shield-alt text-xl"></i>
+        </div>
+        <p>© 2024 CZHU.DESIGN · Beijing Pet Finder Alliance</p>
+    </footer>
+
+</body>
+</html>
